@@ -1,6 +1,6 @@
 # Smart Waste Management System — Backend
 
-Backend service for the **Smart Waste Management System**, developed as part of **Smart India Hackathon (SIH) 2026**.
+**Smart Waste Management System**
 
 The backend provides the core services required by the project, including authentication, user and role management, waste-bin management, complaint management, and the integrated logistics/driver assignment workflow.
 
@@ -26,21 +26,6 @@ The backend currently handles:
 * Driver notification records
 
 The backend is designed so that the frontend, GIS, AI/image-processing, and logistics components can work with the same database and API layer.
-
----
-
-## 2. SIH 2026 Context
-
-This backend is part of the team's **Smart India Hackathon 2026** project.
-
-The system follows a modular approach where different project components integrate with the same backend:
-
-* **Frontend** — interacts with backend APIs and presents the system to users
-* **GIS** — uses geographical information such as bin and complaint coordinates
-* **AI/Image Processing** — uses complaint image information and verification fields
-* **Logistics** — handles driver/worker suggestion and complaint assignment
-
-The Logistics functionality documented in this README is integrated into the existing backend structure.
 
 ---
 
